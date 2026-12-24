@@ -24,7 +24,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var webView: WebView
     private val prefsName = "pos_webview_prefs"
     private val keyServerUrl = "server_url"
-    private val defaultServerUrl = "https://manufacturers-forbes-serving-until.trycloudflare.com"
+    private val defaultServerUrl = "https://alymuhammad180-gif.github.io/kedai-lampung-pos/"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
