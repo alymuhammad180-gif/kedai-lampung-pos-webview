@@ -24,7 +24,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var webView: WebView
     private val prefsName = "pos_webview_prefs"
     private val keyServerUrl = "server_url"
-    private val defaultServerUrl = "http://192.168.100.38:5000"
+    private val defaultServerUrl = "https://manufacturers-forbes-serving-until.trycloudflare.com"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
